@@ -1,0 +1,20 @@
+# Large videos
+*.MOV
+*.mov
+
+# Camera RAW
+*.CR2
+*.cr2
+
+# Blender
+*.blend
+*.blend1
+
+# Photoshop
+*.psd
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
