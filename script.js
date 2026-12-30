@@ -46,6 +46,30 @@ categories.forEach(category => {
 
 
 // =======================================
+// Podsekce (např. Counterpoint, Painting)
+// =======================================
+
+document.querySelectorAll(".subcategory").forEach(subcategory => {
+
+    const button = subcategory.querySelector(".subcategory-button");
+    const content = subcategory.querySelector(".subcategory-content");
+    const arrow = subcategory.querySelector(".arrow");
+
+    content.style.display = "none";
+
+    button.addEventListener("click", () => {
+
+        const isClosed = content.style.display === "none";
+
+        content.style.display = isClosed ? "block" : "none";
+        arrow.textContent = isClosed ? "−" : "+";
+
+    });
+
+});
+
+
+// =======================================
 // Horní navigace
 // =======================================
 

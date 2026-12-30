@@ -325,6 +325,61 @@ nav{
 
 
 /* ==========================================
+   EXPERIMENTAL WORK - PODSEKCE
+========================================== */
+
+.subcategory-button{
+
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:none;
+    border:none;
+
+    color:var(--text);
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-size:28px;
+    font-weight:400;
+
+    cursor:pointer;
+
+    padding:0 0 20px 40px;
+
+    border-bottom:1px solid var(--border);
+
+    margin-bottom:40px;
+}
+
+.subcategory-button:hover{
+
+    opacity:.8;
+}
+
+.subcategory-button .arrow{
+
+    font-size:28px;
+}
+
+.subcategory-content{
+
+    padding-bottom:60px;
+}
+
+/* úvodní fotka projektu přes celou šířku stránky */
+.subcategory .project-hero{
+
+    width:auto;
+
+    margin:0 -60px;
+}
+
+
+/* ==========================================
    PAINTING
 ========================================== */
 
