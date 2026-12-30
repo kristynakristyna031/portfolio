@@ -325,6 +325,22 @@ nav{
 
 
 /* ==========================================
+   PAINTING
+========================================== */
+
+/* malby se zobrazují celé, bez ořezu */
+.painting-gallery{
+
+    align-items:start;
+}
+
+.painting-gallery .gallery-item img{
+
+    height:auto;
+}
+
+
+/* ==========================================
    COUNTERPOINT HERO
 ========================================== */
 
