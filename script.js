@@ -107,3 +107,46 @@ document.querySelectorAll(".nav-links a").forEach(link => {
     });
 
 });
+
+
+// =======================================
+// Otevření sekce podle adresy (např. index.html#painting)
+// =======================================
+
+function openFromHash() {
+
+    const target = document.getElementById(location.hash.slice(1));
+
+    if (!target) return;
+
+    const category = target.closest(".portfolio-category");
+
+    if (!category) return;
+
+    category.querySelector(".category-content").style.display = "block";
+    category.querySelector(".arrow").textContent = "−";
+
+    if (target.classList.contains("subcategory")) {
+
+        target.querySelector(".subcategory-content").style.display = "block";
+        target.querySelector(".arrow").textContent = "−";
+
+    }
+
+    target.scrollIntoView({ behavior: "instant" });
+
+}
+
+openFromHash();
+
+
+// po návratu z detailu díla tlačítkem Zpět se znovu otevře stejná podsekce
+document.querySelectorAll(".info-button").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        history.replaceState(null, "", "#" + link.closest(".subcategory").id);
+
+    });
+
+});

@@ -395,6 +395,190 @@ nav{
 }
 
 
+/* ikona "více informací" na obrázku díla */
+.painting-gallery .gallery-item{
+
+    /* clip místo hidden, aby se ikona mohla držet ve viditelné části obrázku */
+    overflow:clip;
+}
+
+.info-button{
+
+    position:sticky;
+
+    bottom:20px;
+
+    width:44px;
+    height:44px;
+
+    margin:-64px 20px 20px auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:50%;
+
+    background:rgba(10,10,10,.7);
+
+    opacity:0;
+
+    transition:.3s;
+}
+
+.info-button svg{
+
+    width:24px;
+    height:24px;
+
+    fill:var(--text);
+}
+
+.gallery-item:hover .info-button,
+.info-button:focus-visible{
+
+    opacity:1;
+}
+
+.info-button:hover{
+
+    background:var(--text);
+}
+
+.info-button:hover svg{
+
+    fill:var(--background);
+}
+
+/* dotyková zařízení nemají najetí myší, ikona je vidět stále */
+@media (hover:none){
+
+    .info-button{
+
+        opacity:1;
+    }
+}
+
+.subcategory{
+
+    scroll-margin-top:110px;
+}
+
+
+/* ==========================================
+   STRÁNKA DÍLA
+========================================== */
+
+a.logo{
+
+    color:var(--text);
+
+    text-decoration:none;
+}
+
+.artwork{
+
+    padding:120px 60px 80px;
+}
+
+.artwork-back{
+
+    display:inline-block;
+
+    margin-bottom:40px;
+
+    color:var(--secondary-text);
+
+    font-size:16px;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.artwork-back:hover{
+
+    color:var(--text);
+}
+
+.artwork-layout{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:80px;
+}
+
+/* celý obrázek, vždy se vejde na výšku okna */
+.artwork-image{
+
+    display:block;
+
+    max-width:60%;
+    max-height:calc(100vh - 220px);
+
+    border-radius:10px;
+}
+
+.artwork-info{
+
+    flex:1;
+
+    max-width:560px;
+}
+
+.artwork-info h1{
+
+    font-size:42px;
+
+    font-weight:500;
+
+    margin-bottom:16px;
+}
+
+.artwork-info p{
+
+    font-size:18px;
+
+    line-height:1.8;
+}
+
+.artwork-info p + p{
+
+    margin-top:24px;
+}
+
+.artwork-info .artwork-meta{
+
+    color:var(--secondary-text);
+
+    margin-bottom:40px;
+}
+
+@media (max-width:800px){
+
+    .artwork{
+
+        padding:120px 24px 60px;
+    }
+
+    .artwork-layout{
+
+        flex-direction:column;
+
+        gap:40px;
+    }
+
+    .artwork-image{
+
+        max-width:100%;
+        max-height:none;
+    }
+}
+
+
 /* ==========================================
    COUNTERPOINT HERO
 ========================================== */
